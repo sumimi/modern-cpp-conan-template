@@ -1,0 +1,1 @@
+. "/home/rocky/git/github.com/sumimi/modern-cpp-conan-template/vendor/conanbuildenv-release-x86_64.sh"
